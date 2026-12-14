@@ -7,7 +7,7 @@
 
 作者 / Author：He Fangsheng (贺方升 / 贺去病; also known as Dosen)· [hequbing.com](https://www.hequbing.com)
 
-本项目的官网卡片：[任务护照 · Task Passport](https://www.hequbing.com/#p-task-passport)
+本项目在官网的专页：[任务护照 · Task Passport](https://www.hequbing.com/projects/task-passport)
 
 让一个任务带着“当前世界状态”在 DeepSeek Harness、Claude Code、Codex 等 AI Harness 之间接力，不搬运聊天记录。
 
@@ -254,4 +254,3 @@ MIT License
 - [本象协议 · 2Origin](https://github.com/dongsheng123132/2origin): AI 提交语义事务，由确定性编译器校验后落地。保留对象、状态与来源，让字段能回答「凭什么」。
 - [2Origin Computer 本源计算架构](https://github.com/dongsheng123132/2origin-computer): 围绕状态持久化、动作迁移和经验积累探索长程 AI 计算机。开放架构草案、实验记录与长程任务挑战。
 
-全部项目见[官网项目索引](https://www.hequbing.com/#p-task-passport)。
